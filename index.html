@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration System</title>
+    <link rel="shortcut icon" href="./resources/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" />
+</head>
+<body>
+    <header class="container header">
+        <div class="header-top">
+            <img src="./resources/logo.png" alt="Website Logo" class="logo">
+            <h1>Student Registration System</h1>
+        </div>
+
+        <article class="description">
+            <h2>What You Can Do</h2>
+            <ul>
+                <li>Add a student to the list.</li>
+                <li>Edit existing student information.</li>
+                <li>Delete students from the list.</li>
+                <li>Persistent storage with Local Storage.</li>
+            </ul>
+        </article>
+    </header>
+
+    <main class="container">
+        <form class="student-register-form glass-card" action="">
+            <h2 class="form-heading"><i class="fa-solid fa-user-plus"></i> Add Student</h2>
+
+            <div class="form-field">
+                <label for="student-name">Name</label>
+                <input type="text" id="student-name" name="student-name" placeholder="Enter full name" required>
+            </div>
+
+            <div class="form-field">
+                <label for="student-id">Student ID</label>
+                <input type="text" id="student-id" name="student-id" placeholder="Enter student ID" required>
+            </div>
+
+            <div class="form-field">
+                <label for="student-email">Email ID</label>
+                <input type="email" id="student-email" name="student-email" placeholder="example@email.com" required>
+            </div>
+
+            <div class="form-field">
+                <label for="contact-no">Contact No.</label>
+                <input type="tel" id="contact-no" name="contact-no" placeholder="10-digit number" required>
+            </div>
+
+            <div class="form-buttons">
+                <button class="btn submit-btn"><i class="fa-solid fa-plus"></i> Add Student</button>
+                <input type="reset" class="btn reset-btn" value="Reset">
+            </div>
+        </form>
+
+        <section class="student-data-table-container glass-card">
+            <h2 class="student-data-table-container-heading"><i class="fa-solid fa-database"></i> Student Data</h2>
+            <section class="student-table">
+                <p class="no-student-data">No Students Data Available!</p>
+                <table class="student-data-table">
+                    <thead>
+                        <tr class="heading-row">
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Student ID</th>
+                            <th>Email</th>
+                            <th>Contact</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody class="student-data-list"></tbody>
+                </table>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made by <b>Gourav Sharma</b>. All Rights Reserved © 2025</p>
+    </footer>
+
+    <script src="./app.js" defer></script>
+</body>
+</html>
